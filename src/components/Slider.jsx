@@ -4,9 +4,9 @@ export default function Slider() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const slides = [
-    '/images/uni_lab.jpg',
-    '/images/parquet.jpg',
-    '/images/elec_infra.jpg',
+    '/images/hero_architecture.jpg',
+    '/images/hero_construction.jpg',
+    '/images/hero_structure.jpg',
   ];
 
   useEffect(() => {

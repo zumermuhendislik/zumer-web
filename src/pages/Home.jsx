@@ -8,7 +8,8 @@ export default function Home() {
       <section className="relative w-full h-[90vh] md:h-screen flex items-center justify-center overflow-hidden bg-primary">
         <Slider />
         {/* Gradient Overlay for Legibility */}
-        <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent z-10"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/35 to-primary/20 z-10 pointer-events-none"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/75 via-primary/25 to-transparent z-10 pointer-events-none"></div>
         {/* Hero Content */}
         <div className="relative z-20 grid grid-cols-4 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
           <div className="col-span-4 md:col-span-8 lg:col-span-7 flex flex-col gap-6">

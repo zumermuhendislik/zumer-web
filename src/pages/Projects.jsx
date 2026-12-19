@@ -17,6 +17,9 @@ export default function Projects() {
     "Eyüp Güzeltepe ASM Bina Geneli Boya ve Tadilat İşleri",
     "Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları E.A.H. Psikiyatri Acil Kadın-Erkek Tuvaletlerinin Yenilenmesi",
     "Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları E.A.H. Diş Periapikal Görüntüleme Odası Kurşun Kaplama",
+    "Türk-Alman Üniversitesi Otopark Elektrik Altyapısı",
+    "Ataköy Sektörel-2 Vergi Dairesi Acil Durum Tahliye Krokisi",
+    "Yıldız Teknik Üniversitesi Beşiktaş Kampüsü Geneli Acil Durum Tahliye Krokisi",
     "... +200 Proje"
   ];
 

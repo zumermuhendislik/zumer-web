@@ -93,8 +93,8 @@ export default function Home() {
           <div className="col-span-4 md:col-span-6 md:col-start-7 mt-12 md:mt-0 relative">
             <img
               className="w-full aspect-[4/3] object-cover rounded-DEFAULT shadow-md"
-              alt="İnşaat ve Mühendislik Sahası"
-              src="/images/corporate_construction.jpg"
+              alt="Tamamlanmış Modern Kurumsal Yapı ve Mühendislik Uygulaması"
+              src="/images/corporate_vision.jpg"
             />
             <div className="absolute -bottom-8 -left-8 bg-primary p-8 rounded-DEFAULT border border-outline-variant/20 shadow-2xl">
               <p className="font-display-lg text-headline-lg text-on-primary">60+</p>

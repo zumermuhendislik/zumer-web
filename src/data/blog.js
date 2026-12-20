@@ -49,8 +49,9 @@ export const BLOG_POSTS = [
     categoryLabel: 'Sağlık Yapıları',
     readTime: '4 dk okuma',
     date: 'Kasım 2026',
-    image: '/images/corporate_vision.jpg',
-    imageAlt: 'Tamamlanmış modern kurumsal sağlık ve iç mekan uygulaması',
+    image: '/images/projects/mazhar-osman-kursun-kaplama-1.jpg',
+    imageAlt: 'Prof. Dr. Mazhar Osman E.A.H. diş periapikal görüntüleme odası kurşun kaplama saha uygulaması',
+    imagePosition: 'center 35%',
     sections: [
       {
         heading: 'Radyasyon Zırhlama Neden Kritik?',
@@ -65,6 +66,9 @@ export const BLOG_POSTS = [
           'Gözlem camlarında eşdeğer koruma sağlayan kurşunlu cam kullanımı',
           'Elektrik buat ve tesisat geçişlerinin koruyucu plakalarla desteklenmesi',
         ],
+        image: '/images/projects/mazhar-osman-kursun-kaplama-1.jpg',
+        imageAlt: 'Prof. Dr. Mazhar Osman E.A.H. duvar kurşun kaplama (radyasyon zırhlama) saha uygulaması',
+        imageCaption: 'Saha uygulaması: Prof. Dr. Mazhar Osman E.A.H. diş periapikal görüntüleme odasında bindirmeli kurşun levha montajı.',
       },
       {
         heading: 'Teslim Öncesi Kontrol',

@@ -442,6 +442,9 @@ export default function Home({ onOpenQuote }) {
                     <img
                       src={post.image}
                       alt={post.imageAlt}
+                      style={
+                        post.imagePosition ? { objectPosition: post.imagePosition } : undefined
+                      }
                       className={`w-full h-full ${
                         post.imageFit === 'contain' ? 'object-contain' : 'object-cover'
                       } group-hover:scale-105 transition-transform duration-500`}

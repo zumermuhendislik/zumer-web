@@ -157,7 +157,13 @@ export const PROJECTS = [
     institution: 'Prof. Dr. Mazhar Osman E.A.H.',
     scope: 'Radyasyon Zırhlama',
     category: 'health',
-    images: [],
+    images: [
+      {
+        src: '/images/projects/mazhar-osman-kursun-kaplama-1.jpg',
+        alt: 'Prof. Dr. Mazhar Osman E.A.H. Diş Periapikal Görüntüleme Odası duvar kurşun kaplama uygulaması',
+        position: 'center 35%',
+      },
+    ],
   },
   {
     id: 16,

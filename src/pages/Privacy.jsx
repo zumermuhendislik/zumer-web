@@ -32,7 +32,7 @@ const sections = [
   {
     title: '7. İletişim',
     content:
-      'KVKK kapsamındaki haklarınızı kullanmak veya kişisel verilerinizle ilgili sorularınız için info@zumermuhendislik.com adresine e-posta gönderebilir ya da Büyükdere Cad. No:45, Şişli / İstanbul adresine yazılı başvuruda bulunabilirsiniz. Başvurunuz en geç 30 gün içinde yanıtlanacaktır.',
+      'KVKK kapsamındaki haklarınızı kullanmak veya kişisel verilerinizle ilgili sorularınız için muhendislikzumer@gmail.com adresine e-posta gönderebilir ya da +90 532 153 21 78 numaralı telefon hattımızdan bize ulaşabilirsiniz. Başvurunuz en geç 30 gün içinde yanıtlanacaktır.',
   },
 ];
 
@@ -49,7 +49,7 @@ export default function Privacy() {
             Gizlilik Politikası
           </h1>
           <p className="font-body-md text-body-md text-on-surface-variant border-l-2 border-surface-tint pl-4">
-            Son güncelleme: Temmuz 2025 · Bu politika, Zümer Mühendislik'in kişisel verileri nasıl
+            Son güncelleme: Aralık 2026 · Bu politika, Zümer Mühendislik&apos;in kişisel verileri nasıl
             topladığını, kullandığını ve koruduğunu açıklamaktadır.
           </p>
           <div className="w-full h-px bg-outline-variant/30 mt-8"></div>
@@ -85,10 +85,10 @@ export default function Privacy() {
               Bu politika hakkında sorularınız için
             </p>
             <a
-              href="mailto:info@zumermuhendislik.com"
+              href="mailto:muhendislikzumer@gmail.com"
               className="font-body-md text-body-md text-secondary hover:underline"
             >
-              info@zumermuhendislik.com
+              muhendislikzumer@gmail.com
             </a>
             <p className="font-body-sm text-body-sm text-on-surface-variant mt-1">
               adresine ulaşabilirsiniz.

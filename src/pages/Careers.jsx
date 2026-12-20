@@ -27,7 +27,7 @@ export default function Careers() {
       cols: 'md:col-span-8',
       hasImage: true,
       imgUrl:
-        'https://lh3.googleusercontent.com/aida-public/AB6AXuAiXoExyUF-OFpII-Kwkt26ZaDDqgtbW9ZzcwzEQYH79odLB4hNXW8xMK6snJVSd0RO_zCu3F-OCScJbTWcu3DNxMDtLrHFXB8rMGs7weGPiRLDa2zCNPXvyJYvImTxuHW6ZNnXJUu_dG8aI8UI8Xste3ls6RT5r5jDqS-mSeZ-0XN8CMlJMasme-DoQfzjGy6_RawGmt-aXm25jnUJOQsLzKAXF2l28weNFf5VWWRB9VjQankBYvb-3ad08A7np-TZ8mz95QZhQCHT',
+        '/images/corporate_vision.jpg',
     },
   ];
 
@@ -36,30 +36,36 @@ export default function Careers() {
   return (
     <div className="w-full">
       {/* Hero Section */}
-      <section className="relative w-full h-[614px] min-h-[500px] flex items-center justify-center overflow-hidden pt-[80px]">
-        {/* Background Image */}
+      <section className="relative w-full min-h-[54vh] flex items-end overflow-hidden bg-primary pt-[120px] pb-16 md:pb-24">
         <div
-          className="absolute inset-0 bg-cover bg-center z-0"
+          className="absolute inset-0 bg-cover bg-center opacity-35"
           style={{
-            backgroundImage:
-              "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhIOO-P2LQm3xYCWXo4t3CMm_iPpkyanvsYRqff4wxm_uB1iVMN4s8lquuNMW1XKZPk7_8fpnD4bps3G80tu-k66s3O3LahKirIJVVy9Qxrcty4iPZy2TuLD7bdPkn7yF2GqauOT9GYXd1_caS8y7AJxyXs0bPDVPlean5GQrWgLP133Wq05u3W70BdD1jX9GCtUaljmS0HrzkUY94wXOK0kEJNUEAEUDGxNUBUZwI6vnUw73g5BWizzjvdS3oSr9nFuvW9Xs2yQ4l')",
+            backgroundImage: "url('/images/hero_structure.jpg')",
           }}
         ></div>
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-surface/80 backdrop-blur-sm z-10"></div>
-        <div className="relative z-20 text-center max-w-4xl px-margin-mobile md:px-margin-desktop mx-auto animate-fade-in-up">
-          <h1 className="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">
-            Geleceği Beraber İnşa Edelim
-          </h1>
-          <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-8">
-            Sıradışı yapıların ardındaki vizyoner ekibe katılın. Zümer Mühendislik'te mühendislik mükemmelliği ve yenilikçi tasarımı harmanlayarak yarının siluetlerini şekillendiriyoruz.
-          </p>
-          <a
-            className="inline-flex items-center justify-center font-label-lg text-label-lg bg-primary text-on-primary px-8 py-4 rounded-DEFAULT hover:bg-secondary transition-colors duration-300"
-            href="#acik-pozisyonlar"
-          >
-            Açık Pozisyonları İncele
-          </a>
+        <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/80 to-primary/70"></div>
+        <div className="absolute inset-0 grid-overlay opacity-15 pointer-events-none"></div>
+        <div className="relative z-10 max-w-container-max w-full px-margin-mobile md:px-margin-desktop mx-auto animate-fade-in-up">
+          <div className="max-w-3xl">
+            <div className="flex items-center gap-3 mb-5">
+              <span className="w-10 h-[1px] bg-on-primary/50" />
+              <span className="font-label-lg text-xs md:text-sm text-on-primary/80 uppercase tracking-[0.2em]">
+                İnsan Kaynakları
+              </span>
+            </div>
+            <h1 className="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-primary mb-5 leading-tight">
+              Geleceği Beraber İnşa Edelim
+            </h1>
+            <p className="font-body-lg text-base md:text-lg text-inverse-on-surface/90 max-w-2xl mb-8 leading-relaxed">
+              Zümer Mühendislik&apos;te mühendislik disiplini, kalite ve güven odaklı çalışma kültürümüzle kalıcı yapılara imza atıyoruz.
+            </p>
+            <a
+              className="inline-flex items-center justify-center font-label-lg text-sm font-semibold bg-surface text-primary px-8 py-4 rounded-DEFAULT hover:bg-surface-variant transition-colors duration-300"
+              href="#acik-pozisyonlar"
+            >
+              Açık Pozisyonları İncele
+            </a>
+          </div>
         </div>
       </section>
 

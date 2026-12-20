@@ -31,7 +31,7 @@ const sections = [
   },
   {
     title: 'İletişim',
-    content: `Kullanım koşullarımız hakkında sorularınız için info@zumermuhendislik.com adresine e-posta gönderebilir veya Büyükdere Cad. No:195, Levent / İstanbul adresimize yazılı başvuruda bulunabilirsiniz.`,
+    content: `Kullanım koşullarımız hakkında sorularınız için muhendislikzumer@gmail.com adresine e-posta gönderebilir veya +90 532 153 21 78 numaralı telefondan bizimle iletişime geçebilirsiniz.`,
   },
 ];
 
@@ -48,7 +48,7 @@ export default function Terms() {
             Kullanım Koşulları
           </h1>
           <p className="font-body-md text-body-md text-on-surface-variant border-l-2 border-surface-tint pl-4">
-            Son güncelleme: Temmuz 2025 · Bu koşullar, Zümer Mühendislik web sitesini kullanımınıza
+            Son güncelleme: Aralık 2026 · Bu koşullar, Zümer Mühendislik web sitesini kullanımınıza
             ilişkin yasal çerçeveyi belirlemektedir.
           </p>
           <div className="w-full h-px bg-outline-variant/30 mt-8" />
@@ -84,10 +84,10 @@ export default function Terms() {
               Kullanım koşulları hakkında sorularınız için
             </p>
             <a
-              href="mailto:info@zumermuhendislik.com"
+              href="mailto:muhendislikzumer@gmail.com"
               className="font-body-md text-body-md text-secondary hover:underline"
             >
-              info@zumermuhendislik.com
+              muhendislikzumer@gmail.com
             </a>
           </div>
         </div>

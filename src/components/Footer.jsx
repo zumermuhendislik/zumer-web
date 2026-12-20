@@ -5,6 +5,7 @@ export default function Footer() {
     { name: 'Hizmetler', hash: '#services' },
     { name: 'Projeler', hash: '#projects' },
     { name: 'Kurumsal', hash: '#corporate' },
+    { name: 'Blog & Teknik Rehber', hash: '#blog' },
     { name: 'Kariyer', hash: '#careers' },
     { name: 'İletişim', hash: '#contact' },
   ];
@@ -54,10 +55,14 @@ export default function Footer() {
         {/* Contact Info */}
         <div className="flex flex-col gap-4">
           <h4 className="font-headline-sm text-headline-sm text-on-primary">İletişim</h4>
-          <p className="font-body-md text-body-md text-surface-variant/70 leading-relaxed">
-            muhendislikzumer@gmail.com<br />
-            +90 532 153 21 78
-          </p>
+          <div className="flex flex-col gap-2 font-body-md text-body-md text-surface-variant/75 leading-relaxed">
+            <a href="mailto:muhendislikzumer@gmail.com" className="hover:text-on-primary transition-colors">
+              muhendislikzumer@gmail.com
+            </a>
+            <a href="tel:+905321532178" className="hover:text-on-primary transition-colors">
+              +90 532 153 21 78
+            </a>
+          </div>
         </div>
       </div>
 

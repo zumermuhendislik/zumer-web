@@ -72,7 +72,7 @@ export default function Services() {
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('https://lh3.googleusercontent.com/aida/AP1WRLtJnkN7zhVADkK-PzOJaqjVc3MS1Rh4JKs7xp1rLFiCI-EMr_0N-wzkA8JVf9fU3lIcOy07B80PNjicnrF5iPVOBynQK8yAO55QC9qA76SlpXSpwHnwfiDdTrxDIirkWNieG2nDCNwictJwLgdj2Q9liQ5DCkq_uMh394DgsphcBubh9THcujSIISRa0A-LL-twL6PoYPBdATauGFIx8ehuFDKEv4FwBuESqHN9wTixL37f9MPdk-dRZygQ')",
+            backgroundImage: "url('/images/hero_construction.jpg')",
           }}
         />
         {/* Dark gradient overlay — ensures full readability */}

@@ -12,37 +12,43 @@ export default function Slider() {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slides.length);
-    }, 6000);
+    }, 6500);
     return () => clearInterval(timer);
   }, [slides.length]);
 
   return (
-    <div className="absolute inset-0 w-full h-full" id="hero-slider">
-      {slides.map((url, idx) => (
-        <div
-          key={idx}
-          className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out ${
-            idx === currentSlide ? 'opacity-100 z-10' : 'opacity-0 z-0'
-          }`}
-          style={{
-            backgroundImage: `url('${url}')`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-          }}
-        />
-      ))}
+    <div className="absolute inset-0 w-full h-full overflow-hidden" id="hero-slider">
+      {slides.map((url, idx) => {
+        const isActive = idx === currentSlide;
+        return (
+          <div
+            key={idx}
+            className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out ${
+              isActive ? 'opacity-100 z-10' : 'opacity-0 z-0'
+            }`}
+          >
+            <div
+              className={`w-full h-full bg-cover bg-center ${
+                isActive ? 'animate-ken-burns' : ''
+              }`}
+              style={{ backgroundImage: `url('${url}')` }}
+            />
+          </div>
+        );
+      })}
       {/* Slider Indicators */}
       <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 flex gap-2">
         {slides.map((_, idx) => (
           <button
             key={idx}
+            type="button"
             onClick={() => setCurrentSlide(idx)}
-            className={`w-3 h-3 rounded-full transition-all duration-300 ${
+            className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
               idx === currentSlide
-                ? 'bg-on-primary w-8'
-                : 'bg-on-primary/45 hover:bg-on-primary/70'
+                ? 'bg-on-primary w-10'
+                : 'bg-on-primary/40 hover:bg-on-primary/70 w-5'
             }`}
-            aria-label={`Go to slide ${idx + 1}`}
+            aria-label={`Slayt ${idx + 1}`}
           />
         ))}
       </div>

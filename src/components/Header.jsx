@@ -22,6 +22,7 @@ export default function Header({ currentPage, onOpenQuote }) {
     { name: 'Hizmetler', hash: '#services', id: 'services' },
     { name: 'Projeler', hash: '#projects', id: 'projects' },
     { name: 'Kurumsal', hash: '#corporate', id: 'corporate' },
+    { name: 'Blog', hash: '#blog', id: 'blog' },
     { name: 'Kariyer', hash: '#careers', id: 'careers' },
     { name: 'İletişim', hash: '#contact', id: 'contact' },
   ];
@@ -60,7 +61,7 @@ export default function Header({ currentPage, onOpenQuote }) {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-5">
           {navLinks.map((link) => (
             <a key={link.id} className={linkClass(link.id)} href={link.hash}>
               {link.name}
@@ -69,7 +70,7 @@ export default function Header({ currentPage, onOpenQuote }) {
         </nav>
 
         {/* Trailing Action */}
-        <div className="hidden md:flex items-center">
+        <div className="hidden lg:flex items-center">
           <button
             onClick={onOpenQuote}
             className={`font-label-lg text-label-lg px-6 py-3 rounded-DEFAULT transition-all duration-300 cursor-pointer ${
@@ -85,7 +86,7 @@ export default function Header({ currentPage, onOpenQuote }) {
         {/* Mobile Menu Toggle */}
         <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="md:hidden p-2 focus:outline-none"
+          className="lg:hidden p-2 focus:outline-none"
           aria-label="Toggle Menu"
         >
           <span className="material-symbols-outlined text-2xl">
@@ -96,7 +97,7 @@ export default function Header({ currentPage, onOpenQuote }) {
 
       {/* Mobile Drawer Overlay */}
       {isMobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 w-full bg-primary/95 text-on-primary backdrop-blur-xl border-t border-on-primary/10 shadow-lg py-6 px-margin-mobile transition-all duration-300 animate-fade-in-up">
+        <div className="lg:hidden absolute top-full left-0 w-full bg-primary/95 text-on-primary backdrop-blur-xl border-t border-on-primary/10 shadow-lg py-6 px-margin-mobile transition-all duration-300 animate-fade-in-up">
           <nav className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <a

@@ -11,7 +11,7 @@ export default function Corporate() {
             className="bg-cover bg-center w-full h-full"
             style={{
               backgroundImage:
-                "url('/images/corporate_hero.jpg')",
+                "url('/images/hero_structure.jpg')",
             }}
           ></div>
           <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
@@ -147,7 +147,7 @@ export default function Corporate() {
               className="absolute inset-0 bg-cover bg-center rounded-DEFAULT shadow-md"
               style={{
                 backgroundImage:
-                  "url('/images/corporate_construction.jpg')",
+                  "url('/images/hero_architecture.jpg')",
               }}
             ></div>
             {/* Stats overlay */}
@@ -158,8 +158,8 @@ export default function Corporate() {
                   <span className="font-label-sm text-label-sm text-secondary uppercase">Yıllık Tecrübe</span>
                 </div>
                 <div>
-                  <span className="font-headline-lg text-headline-lg text-primary block">60+</span>
-                  <span className="font-label-sm text-label-sm text-secondary uppercase">Tamamlanan Proje</span>
+                  <span className="font-headline-lg text-headline-lg text-primary block">200+</span>
+                  <span className="font-label-sm text-label-sm text-secondary uppercase">Tamamlanan İş</span>
                 </div>
               </div>
             </div>
@@ -167,20 +167,23 @@ export default function Corporate() {
           {/* Text Side */}
           <div className="w-full md:w-1/2 space-y-6">
             <span className="font-label-lg text-label-lg text-secondary uppercase tracking-widest block">
-              Köklü Geçmiş
+              Kurumsal Yapı
             </span>
             <h2 className="font-headline-md text-headline-md text-primary">
-              Mühendislikte Çeyrek Asrı Aşan Güven
+              Mühendislikte Disiplin ve Güven
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Zümer Mühendislik, kurulduğu günden bu yana girdiğimiz bütün işleri başarılı bir şekilde sonlandırmayı ilke edinmiştir. Projelerimizdeki teknik başarı ve disiplinli çalışma anlayışımız, mühendislik disiplinine olan sadakatimizin bir göstergesidir.
+              Zümer Mühendislik, kurulduğu günden bu yana üstlendiği bütün işleri başarılı bir şekilde tamamlamayı ilke edinmiştir. Projelerimizdeki teknik başarı ve disiplinli çalışma anlayışımız, mühendislik standartlarına olan bağlılığımızın bir göstergesidir.
             </p>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Global endüstri standartlarını sadece uygulamakla kalmıyor, aynı zamanda Ar-Ge yatırımlarımızla sektörel gelişime liderlik ediyoruz. Güçlü finansal yapımız ve uzman kadromuzla geleceğin şehirlerini inşa etmeye devam ediyoruz.
+              Kamu kurumları, üniversiteler ve sağlık kuruluşları için yürütülen çalışmalarımızda iş sağlığı ve güvenliği, şartname uyumu ve zamanında teslim önceliğimizdir.
             </p>
-            <button className="border border-outline text-primary font-label-lg text-label-lg px-6 py-3 rounded-DEFAULT hover:bg-surface-variant transition-colors duration-300 flex items-center gap-2">
-              Kurumsal Profil (PDF) <span className="material-symbols-outlined text-sm">download</span>
-            </button>
+            <a
+              href="#contact"
+              className="border border-outline text-primary font-label-lg text-label-lg px-6 py-3 rounded-DEFAULT hover:bg-surface-variant transition-colors duration-300 inline-flex items-center gap-2"
+            >
+              Kurumsal Tanıtım Talep Et <span className="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
           </div>
         </div>
       </section>

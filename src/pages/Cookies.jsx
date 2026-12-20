@@ -133,10 +133,10 @@ export default function Cookies() {
               Çerez politikamız hakkında sorularınız için
             </p>
             <a
-              href="mailto:info@zumermuhendislik.com"
+              href="mailto:muhendislikzumer@gmail.com"
               className="font-body-md text-body-md text-secondary hover:underline"
             >
-              info@zumermuhendislik.com
+              muhendislikzumer@gmail.com
             </a>
             <p className="font-body-sm text-body-sm text-on-surface-variant mt-1">
               adresine ulaşabilirsiniz.

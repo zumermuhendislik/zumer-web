@@ -3,10 +3,12 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import CookieBanner from './components/CookieBanner';
 import QuoteModal from './components/QuoteModal';
+import WhatsAppButton from './components/WhatsAppButton';
 import Home from './pages/Home';
 import Services from './pages/Services';
 import Projects from './pages/Projects';
 import Corporate from './pages/Corporate';
+import Blog from './pages/Blog';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 import Privacy from './pages/Privacy';
@@ -15,7 +17,17 @@ import KVKK from './pages/KVKK';
 import Cookies from './pages/Cookies';
 
 const VALID_PAGES = [
-  'home', 'services', 'projects', 'corporate', 'careers', 'contact', 'privacy', 'cookies', 'terms', 'kvkk',
+  'home',
+  'services',
+  'projects',
+  'corporate',
+  'blog',
+  'careers',
+  'contact',
+  'privacy',
+  'cookies',
+  'terms',
+  'kvkk',
 ];
 
 export default function App() {
@@ -31,14 +43,10 @@ export default function App() {
         setCurrentPage('home');
         window.location.hash = '#home';
       }
-      // Scroll to top immediately on page change
       window.scrollTo(0, 0);
     };
 
-    // Run on mount
     handleHashChange();
-
-    // Listen for hash changes
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
@@ -50,9 +58,11 @@ export default function App() {
       case 'services':
         return <Services />;
       case 'projects':
-        return <Projects />;
+        return <Projects onOpenQuote={() => setIsQuoteModalOpen(true)} />;
       case 'corporate':
         return <Corporate />;
+      case 'blog':
+        return <Blog />;
       case 'careers':
         return <Careers />;
       case 'contact':
@@ -80,6 +90,7 @@ export default function App() {
         {renderPage()}
       </main>
       <Footer />
+      <WhatsAppButton />
       <CookieBanner />
       <QuoteModal
         isOpen={isQuoteModalOpen}

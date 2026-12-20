@@ -47,9 +47,9 @@ export default function KVKK() {
           <div className="bg-surface-container-lowest border border-outline-variant/20 rounded-xl p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
               { label: 'Unvan', value: 'Zümer Mühendislik İnşaat Ticaret Limited Şirketi' },
-              { label: 'Adres', value: 'Büyükdere Cad. No:195, Levent 34394, Şişli / İstanbul' },
-              { label: 'E-posta', value: 'info@zumermuhendislik.com' },
-              { label: 'Telefon', value: '+90 212 555 01 23' },
+              { label: 'İletişim Kanalı', value: 'İstanbul, Türkiye' },
+              { label: 'E-posta', value: 'muhendislikzumer@gmail.com' },
+              { label: 'Telefon', value: '+90 532 153 21 78' },
             ].map((item, i) => (
               <div key={i}>
                 <p className="font-label-sm text-label-sm text-secondary uppercase tracking-wide mb-1">{item.label}</p>
@@ -156,22 +156,25 @@ export default function KVKK() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="mailto:info@zumermuhendislik.com"
+              href="mailto:muhendislikzumer@gmail.com"
               className="flex items-center gap-3 px-5 py-4 bg-surface-container-lowest border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors group"
             >
               <span className="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">mail</span>
               <div>
                 <p className="font-label-sm text-label-sm text-secondary uppercase tracking-wide">E-posta</p>
-                <p className="font-body-md text-body-md text-on-surface">info@zumermuhendislik.com</p>
+                <p className="font-body-md text-body-md text-on-surface">muhendislikzumer@gmail.com</p>
               </div>
             </a>
-            <div className="flex items-center gap-3 px-5 py-4 bg-surface-container-lowest border border-outline-variant/20 rounded-xl">
-              <span className="material-symbols-outlined text-primary">location_on</span>
+            <a
+              href="tel:+905321532178"
+              className="flex items-center gap-3 px-5 py-4 bg-surface-container-lowest border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors group"
+            >
+              <span className="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">call</span>
               <div>
-                <p className="font-label-sm text-label-sm text-secondary uppercase tracking-wide">Posta / Elden</p>
-                <p className="font-body-md text-body-md text-on-surface">Büyükdere Cad. No:195, Levent / İstanbul</p>
+                <p className="font-label-sm text-label-sm text-secondary uppercase tracking-wide">Telefon</p>
+                <p className="font-body-md text-body-md text-on-surface">+90 532 153 21 78</p>
               </div>
-            </div>
+            </a>
           </div>
         </section>
 

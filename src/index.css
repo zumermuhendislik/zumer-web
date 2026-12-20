@@ -132,3 +132,25 @@
 .hero-gradient {
   background: linear-gradient(135deg, #003366 0%, #001e40 100%);
 }
+
+/* Hide scrollbar for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle architectural Ken Burns zoom for hero slider */
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+.animate-ken-burns {
+  animation: kenBurns 7s ease-out forwards;
+}

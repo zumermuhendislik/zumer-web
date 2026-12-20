@@ -1,4 +1,5 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 
 const sections = [
   {
@@ -37,6 +38,11 @@ const sections = [
 ];
 
 export default function Privacy() {
+  useSeo({
+    title: 'Gizlilik Politikası | Zümer Mühendislik',
+    description: 'Zümer Mühendislik gizlilik politikası.',
+    path: '/gizlilik',
+  });
   return (
     <div className="w-full min-h-screen bg-surface pt-[100px] pb-[80px]">
       <div className="max-w-[860px] mx-auto px-margin-mobile md:px-margin-desktop">
@@ -97,7 +103,7 @@ export default function Privacy() {
         </div>
 
         <div className="mt-8 text-center">
-          <a href="#home" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
+          <a href="/" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
             <span className="material-symbols-outlined text-sm">arrow_back</span>
             Ana Sayfaya Dön
           </a>

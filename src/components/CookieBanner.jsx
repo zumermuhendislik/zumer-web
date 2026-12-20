@@ -48,11 +48,11 @@ export default function CookieBanner() {
                 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed max-w-2xl">
                   Web sitemizin düzgün çalışması ve deneyiminizi iyileştirmek amacıyla çerezler
                   kullanıyoruz.{' '}
-                  <a href="#cookies" className="text-secondary underline hover:text-primary transition-colors">
+                  <a href="/cerezler" className="text-secondary underline hover:text-primary transition-colors">
                     Çerez Politikası
                   </a>{' '}
                   ve{' '}
-                  <a href="#privacy" className="text-secondary underline hover:text-primary transition-colors">
+                  <a href="/gizlilik" className="text-secondary underline hover:text-primary transition-colors">
                     Gizlilik Politikası
                   </a>{' '}
                   hakkında daha fazla bilgi alabilirsiniz.

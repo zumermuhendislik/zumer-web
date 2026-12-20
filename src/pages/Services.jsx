@@ -1,68 +1,32 @@
 import React from 'react';
+import { SERVICES } from '../data/services';
+import { useSeo, breadcrumbSchema } from '../seo/useSeo';
+import { abs } from '../seo/site';
 
 export default function Services() {
-  const services = [
-    {
-      title: 'Mimari ve Statik Proje Çizimi',
-      desc: 'Modern mimari ve mühendislik prensiplerine uygun, güvenli, estetik ve işlevsel statik proje ve mimari çizimler gerçekleştiriyoruz.',
-      icon: 'architecture',
-      bullets: [
-        'BIM ve 3D Modelleme Uygulamaları',
-        'Statik Hesap Raporları ve Analizler',
-        'Uygulama ve Detay Projeleri',
-      ],
-    },
-    {
-      title: 'Acil Durum Tahliye Kroki Çizimi',
-      desc: 'Yapılarınızın iş güvenliği ve yangın yönetmeliklerine tam uyumlu, anlaşılır ve profesyonel acil durum tahliye krokilerini çiziyoruz.',
-      icon: 'draw',
-      bullets: [
-        'Yangın ve Kaçış Yolları Belirleme',
-        'İş Sağlığı ve Güvenliği Standartları',
-        'Mimari Plan Tabanlı Çizimler',
-      ],
-    },
-    {
-      title: 'Mekan Planlama',
-      desc: 'İç ve dış mekanları, kullanım amaçlarına en uygun şekilde analiz ederek ergonomik, estetik ve maksimum verimlilik sunacak tasarımlar yapıyoruz.',
-      icon: 'space_dashboard',
-      bullets: [
-        'Kullanım Alanı Analizleri',
-        'Ergonomi ve Fonksiyonellik Tasarımı',
-        'İç Mimari ve Yerleşim Planları',
-      ],
-    },
-    {
-      title: 'Anahtar Teslim İnşaat',
-      desc: 'Planlama aşamasından teslime kadar tüm süreci titizlikle yönetiyor, size sadece taşınmanın keyfini bırakıyoruz. Söz verdiğimiz sürede ve en yüksek kalitede yaşam alanları inşa ediyoruz.',
-      icon: 'foundation',
-      bullets: [
-        'Proje Yönetimi ve Koordinasyon',
-        'Kalite Kontrol ve Güvence',
-        'İş Sağlığı ve Güvenliği Standartları',
-      ],
-    },
-    {
-      title: 'Kentsel Dönüşüm',
-      desc: 'Eski ve riskli yapıları deprem yönetmeliğine uygun, güvenli ve modern yaşam komplekslerine dönüştürüyoruz. Geleceğin şehirlerini güvenle kuruyoruz.',
-      icon: 'location_city',
-      bullets: [
-        'Riskli Yapı Tespiti ve Raporlama',
-        'Yasal Süreç Yönetimi ve Danışmanlık',
-        'Sürdürülebilir Şehir Planlaması',
-      ],
-    },
-    {
-      title: 'Sondaj Zemin Etüt İşleri',
-      desc: 'Deprem güvenliği ve statik projelerin en kritik aşaması olan zemin sondajı, jeolojik-jeoteknik etüt ve zemin mekaniği çalışmalarını profesyonelce yapıyoruz.',
-      icon: 'construction',
-      bullets: [
-        'Zemin Sondaj ve Numune Alımı',
-        'Jeolojik ve Jeoteknik Raporlama',
-        'Laboratuvar Analizleri ve Raporlama',
-      ],
-    },
-  ];
+  useSeo({
+    title: 'Hizmetlerimiz | Mühendislik, Proje ve Taahhüt | Zümer Mühendislik',
+    description:
+      'Mimari ve statik proje, anahtar teslim inşaat, zemin etüdü, tahliye krokisi, laboratuvar altyapısı, parke ve tadilat, kurşun kaplama ve kentsel dönüşüm hizmetleri.',
+    path: '/hizmetler',
+    image: '/images/hero_construction.jpg',
+    schema: [
+      breadcrumbSchema([
+        { name: 'Ana Sayfa', path: '/' },
+        { name: 'Hizmetler', path: '/hizmetler' },
+      ]),
+      {
+        '@type': 'ItemList',
+        itemListElement: SERVICES.map((srv, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: srv.title,
+          url: abs(`/hizmetler/${srv.slug}`),
+        })),
+      },
+    ],
+  });
+  const services = SERVICES;
 
   return (
     <div className="w-full">
@@ -109,11 +73,14 @@ export default function Services() {
                     {srv.icon}
                   </span>
                 </div>
-                <h2 className="font-headline-sm text-headline-sm text-primary mb-4">{srv.title}</h2>
+                <h2 className="font-headline-sm text-headline-sm text-primary mb-4">
+                  <a href={`/hizmetler/${srv.slug}`} className="hover:underline">{srv.title}</a>
+                </h2>
                 <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
                   {srv.desc}
                 </p>
               </div>
+              <div>
               <ul className="space-y-3 font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant/10 pt-4">
                 {srv.bullets.map((bullet, bidx) => (
                   <li key={bidx} className="flex items-start gap-2.5">
@@ -122,6 +89,13 @@ export default function Services() {
                   </li>
                 ))}
               </ul>
+              <a
+                href={`/hizmetler/${srv.slug}`}
+                className="mt-6 inline-flex items-center gap-1 font-semibold text-primary hover:underline"
+              >
+                Detaylı bilgi <span className="material-symbols-outlined text-lg">arrow_forward</span>
+              </a>
+              </div>
             </div>
           ))}
         </div>
@@ -137,7 +111,7 @@ export default function Services() {
             Uzman ekibimizle vizyonunuzu gerçeğe dönüştürmek için ilk adımı atın.
           </p>
           <a
-            href="#contact"
+            href="/iletisim"
             className="inline-flex items-center justify-center bg-primary text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-DEFAULT hover:bg-secondary transition-colors duration-300"
           >
             BİZİMLE İLETİŞİME GEÇİN

@@ -1,7 +1,13 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { useSeo } from '../seo/useSeo';
 import { CATEGORIES, CATEGORY_META, PROJECTS } from '../data/projects';
 
 export default function Projects({ onOpenQuote }) {
+  useSeo({
+    title: 'Referans Projeler | Zümer Mühendislik',
+    description: 'Yıldız Teknik Üniversitesi, TÜBİTAK, MSB ve sağlık kuruluşları için gerçekleştirdiğimiz altyapı, laboratuvar, zemin, tadilat ve tahliye krokisi projeleri.',
+    path: '/projeler',
+  });
   const [activeCategory, setActiveCategory] = useState('all');
   const [selected, setSelected] = useState(null); // { project, index }
 
@@ -265,7 +271,7 @@ export default function Projects({ onOpenQuote }) {
                 </button>
               )}
               <a
-                href="#contact"
+                href="/iletisim"
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-DEFAULT border border-primary text-primary font-label-lg text-sm font-medium hover:bg-surface-container transition-colors duration-300"
               >
                 İletişime Geçin

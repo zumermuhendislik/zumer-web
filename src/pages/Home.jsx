@@ -1,4 +1,7 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
+import { SITE, abs } from '../seo/site';
+import { SERVICES } from '../data/services';
 import Slider from '../components/Slider';
 import AnimatedCounter from '../components/AnimatedCounter';
 import ScrollReveal from '../components/ScrollReveal';
@@ -15,31 +18,37 @@ const STATS = [
 const EXPERTISE_AREAS = [
   {
     icon: 'architecture',
+    slug: 'mimari-ve-statik-proje',
     title: 'Mimari ve Statik Proje',
     desc: 'Yönetmeliklere tam uyumlu uygulama, detay projeleri ve mühendislik hesapları.',
   },
   {
     icon: 'foundation',
+    slug: 'anahtar-teslim-insaat',
     title: 'Anahtar Teslim İnşaat',
     desc: 'Planlamadan kabule kadar disiplinli saha yönetimi ve eksiksiz teslim.',
   },
   {
     icon: 'plumbing',
+    slug: 'laboratuvar-ve-altyapi-isleri',
     title: 'Mekanik & Elektrik Altyapı',
     desc: 'Temiz/atık su tesisatı, laboratuvar altyapısı ve enerji dağıtım sistemleri.',
   },
   {
     icon: 'layers',
+    slug: 'zemin-parke-ve-tadilat',
     title: 'Zemin, Parke & Tadilat',
     desc: 'Kurumsal yapılar için zemin revizyonu, parke imalatı ve iç mekan yenileme.',
   },
   {
     icon: 'emergency',
+    slug: 'acil-durum-tahliye-krokisi',
     title: 'Tahliye Krokisi & İSG',
     desc: 'Yangın ve iş güvenliği standartlarına uygun mimari tabanlı tahliye planları.',
   },
   {
     icon: 'engineering',
+    slug: 'sondaj-zemin-etut',
     title: 'Sondaj & Zemin Etüdü',
     desc: 'Jeolojik-jeoteknik etüt, numune alımı ve laboratuvar analiz raporlaması.',
   },
@@ -64,6 +73,30 @@ const STANDARDS = [
 ];
 
 export default function Home({ onOpenQuote }) {
+  useSeo({
+    title: 'Zümer Mühendislik | Proje, Taahhüt ve Altyapı Çözümleri',
+    description:
+      'Kamu kurumları, üniversiteler ve sağlık tesisleri için mimari ve statik proje, anahtar teslim inşaat, zemin etüdü, altyapı, tadilat ve tahliye krokisi hizmetleri.',
+    path: '/',
+    schema: [
+      {
+        '@type': 'WebSite',
+        name: SITE.name,
+        url: SITE.url,
+        inLanguage: 'tr-TR',
+      },
+      {
+        '@type': 'ItemList',
+        name: 'Hizmetlerimiz',
+        itemListElement: SERVICES.map((srv, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: srv.title,
+          url: abs(`/hizmetler/${srv.slug}`),
+        })),
+      },
+    ],
+  });
   const featuredProjects = PROJECTS.filter((p) => p.images && p.images.length > 0);
   const latestPosts = BLOG_POSTS.slice(0, 3);
 
@@ -90,13 +123,13 @@ export default function Home({ onOpenQuote }) {
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-4">
               <a
-                href="#projects"
+                href="/projeler"
                 className="bg-surface text-primary font-label-lg text-label-lg px-8 py-4 rounded-DEFAULT hover:bg-surface-variant transition-colors duration-300 text-center font-semibold"
               >
                 Projeleri İncele
               </a>
               <a
-                href="#corporate"
+                href="/kurumsal"
                 className="border border-surface/80 text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-DEFAULT hover:bg-surface/10 transition-colors duration-300 flex items-center gap-2 text-center"
               >
                 Kurumsal Profil
@@ -183,7 +216,7 @@ export default function Home({ onOpenQuote }) {
               </ul>
               <div className="pt-2">
                 <a
-                  href="#corporate"
+                  href="/kurumsal"
                   className="inline-flex items-center gap-2 text-primary font-label-lg text-sm font-semibold uppercase tracking-wider hover:gap-3 transition-all duration-300"
                 >
                   Kurumsal Yapımızı Tanıyın
@@ -251,7 +284,7 @@ export default function Home({ onOpenQuote }) {
                 </h2>
               </div>
               <a
-                href="#projects"
+                href="/projeler"
                 className="inline-flex items-center gap-2 self-start md:self-auto px-6 py-3.5 border border-primary text-primary font-label-lg text-sm font-semibold rounded-DEFAULT hover:bg-primary hover:text-on-primary transition-colors duration-300"
               >
                 Tüm Projeleri İncele ({PROJECTS.length})
@@ -265,7 +298,7 @@ export default function Home({ onOpenQuote }) {
                 return (
                   <a
                     key={project.id}
-                    href="#projects"
+                    href="/projeler"
                     className="group bg-surface-container-lowest border border-outline-variant/25 rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-primary/35 transition-all duration-300"
                   >
                     <div
@@ -333,7 +366,7 @@ export default function Home({ onOpenQuote }) {
                 </h2>
               </div>
               <a
-                href="#services"
+                href="/hizmetler"
                 className="inline-flex items-center gap-2 self-start md:self-auto text-primary font-label-lg text-sm font-semibold uppercase tracking-wider hover:gap-3 transition-all duration-300"
               >
                 Tüm Hizmetler
@@ -345,7 +378,7 @@ export default function Home({ onOpenQuote }) {
               {EXPERTISE_AREAS.map((area, idx) => (
                 <a
                   key={idx}
-                  href="#services"
+                  href={`/hizmetler/${area.slug}`}
                   className="group bg-surface-container-lowest border border-outline-variant/20 p-7 rounded-xl hover:border-primary/40 hover:shadow-lg transition-all duration-300 flex flex-col gap-4"
                 >
                   <div className="w-12 h-12 rounded-lg bg-surface-container text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-colors duration-300">
@@ -419,7 +452,7 @@ export default function Home({ onOpenQuote }) {
                 </h2>
               </div>
               <a
-                href="#blog"
+                href="/blog"
                 className="inline-flex items-center gap-2 self-start md:self-auto text-primary font-label-lg text-sm font-semibold uppercase tracking-wider hover:gap-3 transition-all duration-300"
               >
                 Tüm Yazılar ({BLOG_POSTS.length})
@@ -431,7 +464,7 @@ export default function Home({ onOpenQuote }) {
               {latestPosts.map((post) => (
                 <a
                   key={post.id}
-                  href="#blog"
+                  href={`/blog/${post.id}`}
                   className="group bg-surface border border-outline-variant/20 rounded-xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 hover:border-primary/35 transition-all duration-300"
                 >
                   <div
@@ -503,7 +536,7 @@ export default function Home({ onOpenQuote }) {
               </button>
             )}
             <a
-              href="#contact"
+              href="/iletisim"
               className="border border-on-primary/60 text-on-primary font-label-lg text-sm font-semibold px-8 py-4 rounded-DEFAULT hover:bg-on-primary/10 transition-colors duration-300 inline-flex items-center gap-2"
             >
               İletişim

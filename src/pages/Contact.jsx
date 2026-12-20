@@ -1,7 +1,13 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 import ContactForm from '../components/ContactForm';
 
 export default function Contact() {
+  useSeo({
+    title: 'İletişim ve Teklif | Zümer Mühendislik',
+    description: 'Projeniz için keşif ve teklif almak üzere Zümer Mühendislik ile iletişime geçin. Telefon, e-posta ve WhatsApp ile ulaşın.',
+    path: '/iletisim',
+  });
   return (
     <div className="w-full bg-background">
       {/* Unified Corporate Hero */}
@@ -103,7 +109,7 @@ export default function Contact() {
               ></div>
               <div className="absolute inset-0 bg-gradient-to-t from-primary/85 via-primary/25 to-transparent"></div>
               <a
-                href="#projects"
+                href="/projeler"
                 className="absolute bottom-5 left-5 right-5 flex items-center justify-between z-10 text-on-primary group"
               >
                 <div>

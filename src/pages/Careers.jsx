@@ -1,6 +1,12 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 
 export default function Careers() {
+  useSeo({
+    title: "Kariyer | Zümer Mühendislik'te Çalışın",
+    description: 'Zümer Mühendislik ekibine katılın. İnşaat, mimarlık ve mühendislik alanlarında açık pozisyonlar ve çalışma kültürümüz.',
+    path: '/kariyer',
+  });
   const benefits = [
     {
       title: 'Küresel Ölçekte Vizyoner Projeler',
@@ -191,7 +197,7 @@ export default function Careers() {
             </p>
             <a
               className="inline-flex items-center font-label-lg text-label-lg text-primary hover:underline hover:text-secondary transition-all"
-              href="#contact"
+              href="/iletisim"
             >
               Genel Başvuru Yapın <span className="material-symbols-outlined ml-1 text-sm">mail</span>
             </a>

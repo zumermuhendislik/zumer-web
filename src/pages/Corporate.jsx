@@ -1,6 +1,13 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 
 export default function Corporate() {
+  useSeo({
+    title: 'Kurumsal | Vizyon ve Değerlerimiz | Zümer Mühendislik',
+    description: "Zümer Mühendislik'in misyonu, vizyonu ve çalışma ilkeleri. Kalite, iş güvenliği ve zamanında teslim odaklı mühendislik anlayışımız.",
+    path: '/kurumsal',
+    image: '/images/hero_structure.jpg',
+  });
   return (
     <div className="w-full">
       {/* Hero Section */}
@@ -179,7 +186,7 @@ export default function Corporate() {
               Kamu kurumları, üniversiteler ve sağlık kuruluşları için yürütülen çalışmalarımızda iş sağlığı ve güvenliği, şartname uyumu ve zamanında teslim önceliğimizdir.
             </p>
             <a
-              href="#contact"
+              href="/iletisim"
               className="border border-outline text-primary font-label-lg text-label-lg px-6 py-3 rounded-DEFAULT hover:bg-surface-variant transition-colors duration-300 inline-flex items-center gap-2"
             >
               Kurumsal Tanıtım Talep Et <span className="material-symbols-outlined text-sm">arrow_forward</span>

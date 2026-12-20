@@ -1,29 +1,31 @@
 import React from 'react';
+import { SERVICES } from '../data/services';
 
 export default function Footer() {
   const quickLinks = [
-    { name: 'Hizmetler', hash: '#services' },
-    { name: 'Projeler', hash: '#projects' },
-    { name: 'Kurumsal', hash: '#corporate' },
-    { name: 'Blog & Teknik Rehber', hash: '#blog' },
-    { name: 'Kariyer', hash: '#careers' },
-    { name: 'İletişim', hash: '#contact' },
+    { name: 'Hizmetler', hash: '/hizmetler' },
+    { name: 'Projeler', hash: '/projeler' },
+    { name: 'Hizmet Bölgeleri', hash: '/hizmet-bolgeleri' },
+    { name: 'Kurumsal', hash: '/kurumsal' },
+    { name: 'Blog & Teknik Rehber', hash: '/blog' },
+    { name: 'Kariyer', hash: '/kariyer' },
+    { name: 'İletişim', hash: '/iletisim' },
   ];
 
   const legalLinks = [
-    { name: 'Gizlilik Politikası', hash: '#privacy' },
-    { name: 'Kullanım Koşulları', hash: '#terms' },
-    { name: 'KVKK Aydınlatma Metni', hash: '#kvkk' },
-    { name: 'Çerez Politikası', hash: '#cookies' },
+    { name: 'Gizlilik Politikası', hash: '/gizlilik' },
+    { name: 'Kullanım Koşulları', hash: '/kullanim-kosullari' },
+    { name: 'KVKK Aydınlatma Metni', hash: '/kvkk' },
+    { name: 'Çerez Politikası', hash: '/cerezler' },
   ];
 
   return (
     <footer className="w-full bg-primary text-on-primary pt-16 pb-8 px-margin-mobile md:px-margin-desktop flex flex-col gap-12 mt-auto border-t border-outline-variant/10">
       {/* Top Footer Section */}
-      <div className="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div className="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-5 gap-12">
         {/* Brand Description */}
         <div className="col-span-1 md:col-span-2">
-          <a className="flex items-center gap-3 font-display-lg text-headline-md font-black text-on-primary mb-4" href="#home">
+          <a className="flex items-center gap-3 font-display-lg text-headline-md font-black text-on-primary mb-4" href="/">
             <img 
               src="/logo.png" 
               alt="Zümer Mühendislik Logo" 
@@ -47,6 +49,22 @@ export default function Footer() {
                 href={link.hash}
               >
                 {link.name}
+              </a>
+            ))}
+          </nav>
+        </div>
+
+        {/* Services */}
+        <div className="flex flex-col gap-4">
+          <h4 className="font-headline-sm text-headline-sm text-on-primary">Hizmetlerimiz</h4>
+          <nav className="flex flex-col gap-2">
+            {SERVICES.map((srv) => (
+              <a
+                key={srv.slug}
+                className="font-body-md text-body-md text-surface-variant/70 hover:text-on-primary transition-colors duration-200"
+                href={`/hizmetler/${srv.slug}`}
+              >
+                {srv.title}
               </a>
             ))}
           </nav>

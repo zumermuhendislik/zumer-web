@@ -18,13 +18,13 @@ export default function Header({ currentPage, onOpenQuote }) {
   }, []);
 
   const navLinks = [
-    { name: 'Ana Sayfa', hash: '#home', id: 'home' },
-    { name: 'Hizmetler', hash: '#services', id: 'services' },
-    { name: 'Projeler', hash: '#projects', id: 'projects' },
-    { name: 'Kurumsal', hash: '#corporate', id: 'corporate' },
-    { name: 'Blog', hash: '#blog', id: 'blog' },
-    { name: 'Kariyer', hash: '#careers', id: 'careers' },
-    { name: 'İletişim', hash: '#contact', id: 'contact' },
+    { name: 'Ana Sayfa', hash: '/', id: 'home' },
+    { name: 'Hizmetler', hash: '/hizmetler', id: 'services' },
+    { name: 'Projeler', hash: '/projeler', id: 'projects' },
+    { name: 'Kurumsal', hash: '/kurumsal', id: 'corporate' },
+    { name: 'Blog', hash: '/blog', id: 'blog' },
+    { name: 'Kariyer', hash: '/kariyer', id: 'careers' },
+    { name: 'İletişim', hash: '/iletisim', id: 'contact' },
   ];
 
   const headerClass = `fixed top-0 w-full z-50 transition-all duration-500 border-none ${
@@ -49,7 +49,7 @@ export default function Header({ currentPage, onOpenQuote }) {
     <header className={headerClass}>
       <div className="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
         {/* Brand Logo & Name */}
-        <a className="flex items-center gap-3" href="#home">
+        <a className="flex items-center gap-3" href="/">
           <img 
             src="/logo.png" 
             alt="Zümer Mühendislik Logo" 

@@ -1,4 +1,5 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 
 const cookieTypes = [
   {
@@ -31,6 +32,11 @@ const cookieTypes = [
 ];
 
 export default function Cookies() {
+  useSeo({
+    title: 'Çerez Politikası | Zümer Mühendislik',
+    description: 'Zümer Mühendislik çerez politikası.',
+    path: '/cerezler',
+  });
   const handleClearConsent = () => {
     localStorage.removeItem('zuemer_cookie_consent');
     window.location.reload();
@@ -145,7 +151,7 @@ export default function Cookies() {
         </div>
 
         <div className="mt-8 text-center">
-          <a href="#home" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
+          <a href="/" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
             <span className="material-symbols-outlined text-sm">arrow_back</span>
             Ana Sayfaya Dön
           </a>

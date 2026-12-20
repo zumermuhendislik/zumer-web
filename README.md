@@ -1,16 +1,18 @@
-# React + Vite
+# Zümer Mühendislik web sitesi
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React + Vite + Tailwind. Her sayfa build sırasında **statik HTML** olarak üretilir (arama motorları içeriği doğrudan görür), tarayıcıda ise React devralır.
 
-Currently, two official plugins are available:
+## Komutlar
+- `npm run dev` — geliştirme sunucusu
+- `npm run build` — üretim derlemesi: `dist/` içinde her rota için `index.html` + `sitemap.xml` + `404.html`
+- `npm run preview` — derlenmiş siteyi yerelde dene
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Yeni içerik eklemek
+- **Hizmet:** `src/data/services.js` dosyasına bir kayıt ekleyin → `/hizmetler/<slug>` sayfası, sitemap ve footer bağlantısı otomatik oluşur.
+- **Blog yazısı:** `src/data/blog.js` dosyasına kayıt ekleyin → `/blog/<id>` sayfası ve sitemap otomatik oluşur.
+- **Proje:** `src/data/projects.js`
+- Yeni bir sayfa türü eklerseniz `scripts/prerender.mjs` içindeki `ROUTES` listesine de ekleyin.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## SEO
+Her sayfanın başlığı, açıklaması, canonical adresi ve JSON-LD verisi `useSeo(...)` ile sayfa dosyasında tanımlanır (`src/seo/`).
+Yayın sunucusu için `nginx.conf` kullanılır (SPA fallback yoktur; bilinmeyen adres 404 döner).

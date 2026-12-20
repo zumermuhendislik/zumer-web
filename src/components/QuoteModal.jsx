@@ -255,7 +255,7 @@ export default function QuoteModal({ isOpen, onClose }) {
                 {/* Submit row */}
                 <div className="flex items-center justify-between gap-4 pt-1">
                   <p className="font-body-sm text-body-sm text-on-surface-variant">
-                    <a href="#privacy" onClick={onClose} className="underline hover:text-primary transition-colors">Gizlilik Politikası</a>'nı kabul ediyorum.
+                    <a href="/gizlilik" onClick={onClose} className="underline hover:text-primary transition-colors">Gizlilik Politikası</a>'nı kabul ediyorum.
                   </p>
                   <button
                     type="submit" id="quote-submit-btn"

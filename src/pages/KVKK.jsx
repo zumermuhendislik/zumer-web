@@ -1,4 +1,5 @@
 import React from 'react';
+import { useSeo } from '../seo/useSeo';
 
 const rights = [
   { icon: 'manage_search', title: 'Bilgi Alma', desc: 'Kişisel verilerinizin işlenip işlenmediğini ve hangi verilerin işlendiğini öğrenme hakkı.' },
@@ -19,6 +20,11 @@ const dataCategories = [
 ];
 
 export default function KVKK() {
+  useSeo({
+    title: 'KVKK Aydınlatma Metni | Zümer Mühendislik',
+    description: 'Zümer Mühendislik kişisel verilerin korunması aydınlatma metni.',
+    path: '/kvkk',
+  });
   return (
     <div className="w-full min-h-screen bg-surface pt-[100px] pb-[80px]">
       <div className="max-w-[860px] mx-auto px-margin-mobile md:px-margin-desktop">
@@ -179,7 +185,7 @@ export default function KVKK() {
         </section>
 
         <div className="mt-8 text-center">
-          <a href="#home" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
+          <a href="/" className="font-label-lg text-label-lg text-primary hover:underline flex items-center justify-center gap-1">
             <span className="material-symbols-outlined text-sm">arrow_back</span>
             Ana Sayfaya Dön
           </a>
